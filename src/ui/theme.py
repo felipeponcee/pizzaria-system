@@ -37,6 +37,13 @@ STATUS_LABELS = {
     "delivered": "Entregue",
     "canceled": "Cancelado",
 }
+ORDER_TYPE_LABELS = {"counter": "Balcão", "delivery": "Entrega"}
+PAYMENT_LABELS = {
+    "cash": "Dinheiro",
+    "pix": "Pix",
+    "credit_card": "Cartão de crédito",
+    "debit_card": "Cartão de débito",
+}
 STATUS_COLORS = {
     "received": INFO,
     "preparing": WARNING,
